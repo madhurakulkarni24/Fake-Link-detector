@@ -1,0 +1,44 @@
+================================================================================
+UPLOAD PROJECT TO GITHUB
+Repository: https://github.com/madhurakulkarni24/Fake-Link-detector
+================================================================================
+
+STEP 1: INSTALL GIT (REQUIRED)
+-------------------------------
+1. Download: https://git-scm.com/download/win
+2. Install (use default settings)
+3. RESTART PowerShell after installation
+
+STEP 2: VERIFY GIT
+------------------
+Open PowerShell and run:
+  git --version
+Should show: git version 2.x.x
+
+STEP 3: UPLOAD FILES
+--------------------
+Open PowerShell in your project folder and run these commands:
+
+  git init
+  git add .
+  git commit -m "Initial commit: AI Fake Detection System"
+  git remote add origin https://github.com/madhurakulkarni24/Fake-Link-detector.git
+  git branch -M main
+  git push -u origin main
+
+STEP 4: AUTHENTICATION
+----------------------
+When prompted:
+  Username: madhurakulkarni24
+  Password: Use Personal Access Token (NOT your GitHub password)
+
+Get token from: https://github.com/settings/tokens
+- Click "Generate new token (classic)"
+- Select "repo" scope
+- Copy token and use as password
+
+================================================================================
+After upload, your files will be at:
+https://github.com/madhurakulkarni24/Fake-Link-detector
+================================================================================
+
